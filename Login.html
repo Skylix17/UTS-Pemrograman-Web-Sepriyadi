@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Login.css">
+</head>
+<body>
+    <header>
+        <h1>Halaman Login</h1>
+        <p>login gih</p>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="CV.html">CV</a></li>
+            <li><a href="Foto.html">Foto Saya</a></li>
+            <li><a href="Login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <div class="container-form">
+        <form class="form" id="login">
+            <div class="nama-form">
+                <label class="label-form" for="nama">Nama</label>
+                <input class="input-form" type="text" id="nama" name="nama" placeholder="Masukkan Nama" required/>
+                <br>
+            </div>
+
+            <div class="email-form">
+                <label class="label-form" for="email">Email</label>
+                <input class="input-form" type="email" id="email" name="email" placeholder="Masukkan Email" required/>
+                <br>
+            </div>
+
+            <div class="Sandi-form">
+                <label class="label-form" for="password">Password</label>
+                <input class="sandi-form" type="password" id="password" name="password" placeholder="Tulis password anda" required/>
+                <br>
+            </div>
+
+            <div>
+                <button class="btn-submit-form" type="submit">Submit</button>
+                <button class="btn-reset-form" type="reset">reset</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="Login.js"></script>
+
+    <footer>
+        <p>&copy; 2026 website pribadi saya.</p>
+    </footer>
+</body>
+</html>
